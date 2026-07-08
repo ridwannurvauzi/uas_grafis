@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simulasi Game Sepak Bola Mini 3D</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="hud">
+    <div id="scoreboard">
+      <div class="team home">
+        <span class="dot blue"></span><span class="team-name">BIRU</span>
+        <span id="score-home">0</span>
+      </div>
+      <div id="timer">05:00</div>
+      <div class="team away">
+        <span id="score-away">0</span>
+        <span class="team-name">MERAH</span><span class="dot red"></span>
+      </div>
+    </div>
+    <div id="msg-banner"></div>
+    <button id="btn-gui-toggle" title="Pengaturan">⚙</button>
+    <button id="btn-pause" title="Jeda">❚❚</button>
+  </div>
+
+  <div id="pause-overlay" class="hidden">
+    <div class="pause-box">
+      <h2>JEDA</h2>
+      <button id="btn-resume" class="btn-primary">Lanjutkan</button>
+      <button id="btn-restart" class="btn-secondary">Ulangi Pertandingan</button>
+      <button id="btn-menu" class="btn-secondary">Restart</button>
+    </div>
+  </div>
+
+  <div id="fulltime-overlay" class="hidden">
+    <div class="pause-box">
+      <h2 id="ft-title">WAKTU HABIS</h2>
+      <p id="ft-score"></p>
+      <button id="btn-again" class="btn-primary">Main Lagi</button>
+      <button id="btn-menu2" class="btn-secondary">Restart</button>
+    </div>
+  </div>
+
+  <canvas id="game-canvas"></canvas>
+
+  <script type="module" src="/src/boot.js"></script>
+</body>
+</html>

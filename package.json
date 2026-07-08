@@ -1,0 +1,19 @@
+{
+  "name": "mini-soccer-3d-fixed",
+  "version": "1.0.0",
+  "description": "Mini Soccer 3D menggunakan Three.js, Cannon-es, dan Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "0.150.1",
+    "cannon-es": "0.20.0",
+    "lil-gui": "0.19.2"
+  },
+  "devDependencies": {
+    "vite": "5.4.11"
+  }
+}
